@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect} from 'react';
 // 1. PREMIUM GLOBAL STYLES & INTERACTIVE ANIMATIONS
 const PortfolioStyles = () => (
   <style>{`
