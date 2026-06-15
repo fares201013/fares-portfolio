@@ -269,7 +269,7 @@ const Projects = () => {
       desc: "An enterprise-grade Power BI decision matrix analyzing geographical real estate behavior, valuation adjustments, property tracking, and statistical trend predictions.",
       tech: ["Power BI", "Data Analytics", "Data Visualization", "Statistical Analysis"],
       demo: null,
-      github: "https://github.com/fares201013/Developer-Portfolio-"
+      github: "https://github.com/fares201013/Powerbi-real-estate-dashboard"
     }
   ];
 
