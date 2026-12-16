@@ -270,6 +270,34 @@ const Projects = () => {
       tech: ["Power BI", "Data Analytics", "Data Visualization", "Statistical Analysis"],
       demo: null,
       github: "https://github.com/fares201013/Powerbi-real-estate-dashboard"
+    },
+    {
+      title: "Procurement & Supplier Portal for Elsewedy Electric",
+      desc: "Graduation project: an employee portal to raise and track purchase requests and a supplier portal to submit quotations, with a full approval workflow, 10-stage request tracking, an AI assistant that turns supplier offers into structured tables, and an animated UI with 3D elements and dark/light mode. My role: front end and back end.",
+      tech: ["React", "Vite", "Supabase", "AI", "Vercel"],
+      demo: "https://profilecard-updated.vercel.app",
+      github: null
+    },
+    {
+      title: "STA Agent: AI Assistant for Elsewedy Technical Academy",
+      desc: "A chatbot that answers students' and parents' questions about admissions, fees and specializations in Egyptian Arabic, Modern Standard Arabic or English, citing a source for every answer and saying when it is not sure instead of guessing. Includes voice questions, read-aloud answers, a specialization quiz and an admin panel for adding knowledge.",
+      tech: ["Next.js", "AI", "Vercel"],
+      demo: "https://sta-agent-theta.vercel.app/chat",
+      github: null
+    },
+    {
+      title: "ElNeel Pack: Printing & Packaging Factory Website",
+      desc: "An Arabic website for a factory that prints boxes for well-known appliance brands: services and workflow overview, a gallery of 14 box designs for brands like Starmatic, Wilson and AKAI, and a client registration form that sends details straight to the factory's WhatsApp.",
+      tech: ["HTML", "CSS", "JavaScript", "Vercel"],
+      demo: "https://elneel-pack.vercel.app",
+      github: "https://github.com/fares201013/elneel-pack"
+    },
+    {
+      title: "Dawliya Group: Produce Export Company Website",
+      desc: "Fixed and upgraded a trilingual (French, English, Arabic) website for a fruit and vegetable exporter serving clients in Africa and Europe: repaired navigation and broken buttons, removed outdated content, added a WhatsApp quote-request button, and moved the site to the company's own domain on Vercel.",
+      tech: ["React", "TanStack Start", "Vercel", "Custom Domain"],
+      demo: "https://3a-international.co",
+      github: "https://github.com/fares201013/dawliya-original-fixed"
     }
   ];
 
@@ -293,7 +321,7 @@ const Projects = () => {
                 </div>
                 <div style={{ display: 'flex', gap: '16px' }}>
                   {proj.demo && <a href={proj.demo} target="_blank" rel="noreferrer" className="btn-premium btn-primary" style={{ padding: '12px 28px', fontSize: '0.88rem' }}>Live Demo</a>}
-                  <a href={proj.github} target="_blank" rel="noreferrer" className="btn-premium btn-secondary" style={{ padding: '12px 28px', fontSize: '0.88rem' }}>GitHub Repository</a>
+                  {proj.github && <a href={proj.github} target="_blank" rel="noreferrer" className="btn-premium btn-secondary" style={{ padding: '12px 28px', fontSize: '0.88rem' }}>GitHub Repository</a>}
                 </div>
               </div>
             </div>
